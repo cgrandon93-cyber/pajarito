@@ -121,7 +121,7 @@
     "fake-indexeddb": "^6.0.0",
     "i18next-cli": "^1.5.11",
     "jest-websocket-mock": "^2.5.0",
-    "jsdom": "^24.1.1",
+    "jsdom": "^29.0.1",
     "monaco-editor": "^0.52.2",
     "msw": "^2.3.5",
     "patch-package": "^8.0.1",

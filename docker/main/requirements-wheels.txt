@@ -8,7 +8,7 @@ fastapi[standard-no-fastapi-cloud-cli] == 0.116.*
 uvicorn == 0.35.*
 slowapi == 0.1.*
 joserfc == 1.2.*
-cryptography == 44.0.*
+cryptography == 46.0.*
 pathvalidate == 3.3.*
 markupsafe == 3.0.*
 python-multipart == 0.0.20
